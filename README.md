@@ -14,11 +14,11 @@ x install iperf
 
 ## Code insight
 
-Total: **38,692** lines of code across **60** files in the top 5 languages.
+Total: **38,724** lines of code across **60** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 14,136 | 2,236 | 2,084 | 26 |
+| C | 14,168 | 2,247 | 2,089 | 26 |
 | Sh | 8,964 | 2,194 | 1,308 | 7 |
 | M4 | 8,402 | 2,288 | 992 | 4 |
 | Autoconf | 3,285 | 167 | 369 | 6 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.22.1` (2026-11-20)
-- **Last commit**: 2026-11-25
+- **Last commit**: 2026-12-02
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 8,925 · **Forks**: 1,482 · **Open issues**: 1,204 · **Contributors**: 157
+- **Stars**: 8,929 · **Forks**: 1,482 · **Open issues**: 1,204 · **Contributors**: 157
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 464 · **Open PRs**: 105 · **Closed issues**: 1040 · **Open issues**: 164 · **Commits**: 1809
+- **Releases**: 14 · **Merged PRs**: 466 · **Open PRs**: 103 · **Closed issues**: 1040 · **Open issues**: 164 · **Commits**: 1811
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 4 | 24 | 1 | 8 | 7 |
-| last60d | 2026-10-03 | 1 | 9 | 30 | 1 | 8 | 13 |
-| 90d | 2026-09-03 | 2 | 12 | 34 | 3 | 11 | 23 |
-| last180d | 2026-06-05 | 2 | 20 | 40 | 4 | 17 | 35 |
-| 360d | 2025-12-07 | 3 | 49 | 47 | 14 | 27 | 85 |
-| last720d | 2024-12-12 | 7 | 99 | 62 | 48 | 58 | 280 |
+| 30d | 2026-11-04 | 1 | 5 | 23 | 0 | 8 | 9 |
+| last60d | 2026-10-05 | 1 | 11 | 28 | 1 | 8 | 15 |
+| 90d | 2026-09-05 | 2 | 14 | 32 | 3 | 11 | 25 |
+| last180d | 2026-06-07 | 2 | 22 | 38 | 4 | 17 | 37 |
+| 360d | 2025-12-09 | 3 | 50 | 45 | 14 | 27 | 87 |
+| last720d | 2024-12-14 | 7 | 99 | 60 | 48 | 57 | 280 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for iperf lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:22:51Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T00:57:02Z._
