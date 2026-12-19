@@ -14,11 +14,11 @@ x install iperf
 
 ## Code insight
 
-Total: **38,755** lines of code across **60** files in the top 5 languages.
+Total: **38,762** lines of code across **60** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 14,199 | 2,257 | 2,092 | 26 |
+| C | 14,200 | 2,257 | 2,092 | 26 |
 | Sh | 8,964 | 2,194 | 1,308 | 7 |
 | M4 | 8,402 | 2,288 | 992 | 4 |
 | Autoconf | 3,285 | 167 | 369 | 6 |
@@ -42,35 +42,35 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `3.22.1` (2026-11-20)
-- **Last commit**: 2026-12-11
+- **Latest**: `3.22.2` (2026-12-18)
+- **Last commit**: 2026-12-18
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 8,949 · **Forks**: 1,491 · **Open issues**: 1,205 · **Contributors**: 159
+- **Stars**: 8,950 · **Forks**: 1,491 · **Open issues**: 1,205 · **Contributors**: 159
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 469 · **Open PRs**: 103 · **Closed issues**: 1041 · **Open issues**: 164 · **Commits**: 1818
+- **Releases**: 15 · **Merged PRs**: 470 · **Open PRs**: 104 · **Closed issues**: 1041 · **Open issues**: 164 · **Commits**: 1822
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 4 | 11 | 0 | 3 | 5 |
-| last60d | 2026-10-19 | 1 | 10 | 28 | 1 | 9 | 12 |
-| 90d | 2026-09-19 | 2 | 16 | 31 | 3 | 11 | 27 |
-| last180d | 2026-06-21 | 2 | 23 | 38 | 5 | 17 | 37 |
-| 360d | 2025-12-23 | 3 | 51 | 44 | 14 | 26 | 88 |
-| last720d | 2024-12-28 | 6 | 100 | 60 | 49 | 56 | 280 |
+| 30d | 2026-11-19 | 2 | 4 | 12 | 0 | 3 | 7 |
+| last60d | 2026-10-20 | 2 | 11 | 29 | 1 | 9 | 14 |
+| 90d | 2026-09-20 | 3 | 17 | 32 | 3 | 11 | 30 |
+| last180d | 2026-06-22 | 3 | 24 | 39 | 5 | 17 | 40 |
+| 360d | 2025-12-24 | 4 | 52 | 45 | 14 | 26 | 91 |
+| last720d | 2024-12-29 | 7 | 101 | 61 | 49 | 56 | 284 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [iperf-3.22.1.tar.gz](https://github.com/esnet/iperf/releases/download/3.22.1/iperf-3.22.1.tar.gz) | 831.6 KiB | `native/unknown` |
-| [iperf-3.22.1.tar.gz.sha256](https://github.com/esnet/iperf/releases/download/3.22.1/iperf-3.22.1.tar.gz.sha256) | 86 B | `other` |
+| [iperf-3.22.2.tar.gz](https://github.com/esnet/iperf/releases/download/3.22.2/iperf-3.22.2.tar.gz) | 831.7 KiB | `native/unknown` |
+| [iperf-3.22.2.tar.gz.sha256](https://github.com/esnet/iperf/releases/download/3.22.2/iperf-3.22.2.tar.gz.sha256) | 86 B | `other` |
 
 ## Improve this data
 
@@ -81,4 +81,4 @@ Install metadata for iperf lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T04:59:51Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T04:53:51Z._
