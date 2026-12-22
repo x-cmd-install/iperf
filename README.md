@@ -14,7 +14,7 @@ x install iperf
 
 ## Code insight
 
-Total: **38,762** lines of code across **60** files in the top 5 languages.
+Total: **38,765** lines of code across **60** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.22.2` (2026-12-18)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-21
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 8,955 · **Forks**: 1,490 · **Open issues**: 1,205 · **Contributors**: 159
+- **Stars**: 8,955 · **Forks**: 1,490 · **Open issues**: 1,206 · **Contributors**: 160
 
 ## Totals (cumulative)
 
-- **Releases**: 15 · **Merged PRs**: 470 · **Open PRs**: 104 · **Closed issues**: 1041 · **Open issues**: 164 · **Commits**: 1822
+- **Releases**: 15 · **Merged PRs**: 471 · **Open PRs**: 104 · **Closed issues**: 1041 · **Open issues**: 165 · **Commits**: 1823
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 3 | 11 | 0 | 3 | 4 |
-| last60d | 2026-10-22 | 2 | 11 | 28 | 1 | 9 | 14 |
-| 90d | 2026-09-22 | 3 | 17 | 32 | 3 | 11 | 30 |
-| last180d | 2026-06-24 | 3 | 24 | 39 | 5 | 16 | 39 |
-| 360d | 2025-12-26 | 4 | 52 | 45 | 13 | 26 | 90 |
-| last720d | 2024-12-31 | 7 | 101 | 61 | 49 | 56 | 284 |
+| 30d | 2026-11-22 | 1 | 4 | 10 | 0 | 4 | 5 |
+| last60d | 2026-10-23 | 2 | 12 | 28 | 1 | 10 | 15 |
+| 90d | 2026-09-23 | 3 | 18 | 32 | 3 | 12 | 31 |
+| last180d | 2026-06-25 | 3 | 25 | 39 | 5 | 17 | 40 |
+| 360d | 2025-12-27 | 4 | 52 | 45 | 13 | 27 | 91 |
+| last720d | 2025-01-01 | 7 | 102 | 61 | 49 | 57 | 285 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for iperf lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:13:40Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:30:19Z._
