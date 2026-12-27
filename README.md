@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,968 · **Forks**: 1,493 · **Open issues**: 1,206 · **Contributors**: 161
+- **Stars**: 8,967 · **Forks**: 1,495 · **Open issues**: 1,206 · **Contributors**: 161
 
 ## Totals (cumulative)
 
-- **Releases**: 15 · **Merged PRs**: 473 · **Open PRs**: 103 · **Closed issues**: 1041 · **Open issues**: 165 · **Commits**: 1828
+- **Releases**: 15 · **Merged PRs**: 473 · **Open PRs**: 104 · **Closed issues**: 1041 · **Open issues**: 165 · **Commits**: 1828
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 1 | 3 | 9 | 0 | 2 | 6 |
-| last60d | 2026-10-27 | 2 | 11 | 28 | 1 | 10 | 16 |
-| 90d | 2026-09-27 | 3 | 19 | 32 | 3 | 11 | 32 |
-| last180d | 2026-06-29 | 3 | 27 | 39 | 5 | 17 | 43 |
-| 360d | 2025-12-31 | 4 | 53 | 45 | 12 | 26 | 94 |
-| last720d | 2025-01-05 | 7 | 103 | 60 | 49 | 57 | 290 |
+| 30d | 2026-11-27 | 1 | 3 | 9 | 0 | 2 | 6 |
+| last60d | 2026-10-28 | 2 | 11 | 29 | 1 | 10 | 16 |
+| 90d | 2026-09-28 | 3 | 19 | 33 | 3 | 11 | 32 |
+| last180d | 2026-06-30 | 3 | 26 | 40 | 5 | 17 | 43 |
+| 360d | 2026-01-01 | 4 | 53 | 46 | 12 | 26 | 94 |
+| last720d | 2025-01-06 | 7 | 103 | 61 | 49 | 57 | 290 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for iperf lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:37:02Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:27:54Z._
